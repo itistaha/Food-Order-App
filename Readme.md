@@ -15,7 +15,3 @@
 - Delve into the architecture and communication dynamics of the backend system, providing a holistic understanding of the app's infrastructure.
 - Decode the backend code intricacies, unraveling its functionality and significance.
 - Elevate your skills with expert tips and tricks to propel your journey forward in the world of app development.
-
-# Online_Food_Order-App
-# Online_Food_Order-App
-# Online_Food_Order-App
